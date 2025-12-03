@@ -18,8 +18,8 @@
 <br>
 
 <div align="center">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FNevs&show_icons=true&title_color=c674ff&text_color=FFFFFF&icon_color=c674ff&bg_color=0D1017&hide_border=true&cache_seconds=86400" />
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FNevs&title_color=c674ff&text_color=FFFFFF&icon_color=FFFFFF&bg_color=0D1017&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Langs"/>
+   <img height="180em" src="https://github-readme-stats-fnevs.vercel.app/api?username=FNevs&show_icons=true&title_color=c674ff&text_color=FFFFFF&icon_color=c674ff&bg_color=0D1017&hide_border=true&cache_seconds=86400" />
+   <img height="180em" src="https://github-readme-stats-fnevs.vercel.app/api/top-langs/?username=FNevs&title_color=c674ff&text_color=FFFFFF&icon_color=FFFFFF&bg_color=0D1017&hide_border=true&include_all_commits=true&count_private=true&layout=compact&exclude_repo=OpenCV_Tutorials" alt="Top Langs"/>
 </div>
 
 <br>
